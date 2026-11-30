@@ -1,0 +1,10 @@
+[
+ {
+  "ticker": "APA",
+  "reason": "no usable USD income statement periods"
+ },
+ {
+  "ticker": "SPOT",
+  "reason": "no annual periods found"
+ }
+]
